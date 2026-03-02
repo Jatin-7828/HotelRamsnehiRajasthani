@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Ramsnehi Rajasthani – Family Restaurant</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="theme-light"> <!-- Light by default, logic allows switching to dark -->
+
+    <!-- Loading Animation -->
+    <div id="loader" class="loader-wrapper">
+        <div class="loader-content">
+            <h1 class="loader-logo gold-gradient-text">Ramsnehi</h1>
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navbar -->
+    <header id="header">
+        <nav class="navbar container">
+            <div class="logo">
+                <a href="#hero">Ramsnehi <span>Rajasthani</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#restaurant">Restaurant</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="nav-actions">
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Dark/Light Mode"><i
+                            class="fas fa-moon"></i></button>
+                    <a href="PDFmenu.pdf" download class="btn btn-outline-gold download-menu-btn"><i
+                            class="fas fa-download"></i> Menu</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Parallax Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg parallax" style="background-image: url('main2.img.jpeg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <div class="mandala-watermark"></div>
+            <h1 class="gold-gradient-text">Welcome to Hotel Ramsnehi Rajasthani</h1>
+            <p class="subheading">Royal Hospitality | Pure Veg Restaurant | Comfortable Stay</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary btn-glow" onclick="openBookingModal()">Book a Room</button>
+                <a href="PDFmenu.pdf" class="btn btn-secondary btn-glow">View Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section section-padding has-mandala-bg">
+        <div class="container split-layout">
+            <div class="about-image reveal fade-left">
+                <img src="building day new.png" alt="Hotel Reception">
+            </div>
+            <div class="about-text reveal fade-right">
+                <h2 class="section-title">Experience Royal Comfort <span class="title-underline"></span></h2>
+                <p>Hotel Ramsnehi Rajasthani is a 24x7 family hotel and restaurant offering AC and Non-AC rooms along
+                    with authentic Rajasthani and Indian cuisine. Located conveniently for travelers, we provide clean
+                    rooms, hygienic food, and a family-friendly environment designed to make you feel like royalty.</p>
+                <ul class="feature-list">
+                    <li><i class="fas fa-check-circle gold-icon"></i> 24x7 Front Desk Support</li>
+                    <li><i class="fas fa-check-circle gold-icon"></i> Premium Rajasthani Dining</li>
+                    <li><i class="fas fa-check-circle gold-icon"></i> Safe & Secure Environment</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms-section section-padding bg-dark has-mandala-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title gold-gradient-text">Our Royal Stay <span class="title-underline"></span></h2>
+                <p>Choose from our meticulously crafted accommodations to suit your needs.</p>
+            </div>
+            <div class="grid-layout three-cols">
+                <!-- Room 1 -->
+                <div class="card room-card reveal fade-up">
+                    <div class="card-img-wrap">
+                        <img src="Acroom2new.png" alt="AC Room">
+                    </div>
+                    <div class="card-content">
+                        <h3>AC Rooms</h3>
+                        <p>Fully air-conditioned luxury rooms with premium bedding, smart TV, and en-suite facilities.
+                        </p>
+                        <div class="price">₹1,499<span>/night</span></div>
+                        <button class="btn btn-full btn-outline-gold" onclick="openBookingModal('AC Room')">Book
+                            Now</button>
+                    </div>
+                </div>
+                <!-- Room 2 -->
+                <div class="card room-card reveal fade-up delay-1">
+                    <div class="card-img-wrap">
+                        <img src="nonacroom.png" alt="Non-AC Room">
+                    </div>
+                    <div class="card-content">
+                        <h3>Non-AC Rooms</h3>
+                        <p>Comfortable and well-ventilated rooms with all essential amenities for a budget-friendly
+                            stay.</p>
+                        <div class="price">₹999<span>/night</span></div>
+                        <button class="btn btn-full btn-outline-gold" onclick="openBookingModal('Non-AC Room')">Book
+                            Now</button>
+                    </div>
+                </div>
+                <!-- Room 3 -->
+                <div class="card room-card reveal fade-up delay-2">
+                    <div class="card-img-wrap">
+                        <img src="HALL.IMG.jpeg" alt="Family Room">
+                    </div>
+                    <div class="card-content">
+                        <h3>Party Hall</h3>
+                        <p>Elegant multipurpose hall for parties, ceremonies, meetings, birthdays, with décor and
+                            catering service's.</p>
+                        <div class="price">₹2,999<span>/event</span></div>
+                        <button class="btn btn-full btn-outline-gold" onclick="openBookingModal('Family Room')">Book
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Restaurant Section -->
+    <section id="restaurant" class="restaurant-section section-padding has-textured-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Authentic Flavors <span class="title-underline"></span></h2>
+                <p>Savor the taste of pure vegetarian traditional Rajasthani and Indian cuisine.</p>
+            </div>
+            <div class="split-layout reverse">
+                <div class="restaurant-image reveal fade-right">
+                    <img src="customer.img.jpeg" alt="Restaurant Interior">
+                </div>
+                <div class="restaurant-features grid-layout two-cols reveal fade-left">
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                        <h4>Pure Veg</h4>
+                        <p>100% vegetarian dishes prepared with care.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <h4>Family Seating</h4>
+                        <p>Comfortable and private dining areas for families.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-drumstick-bite"
+                                style="text-decoration: line-through;"></i> <i class="fas fa-utensils"></i></div>
+                        <h4>Rajasthani Thali</h4>
+                        <p>Experience the royal feast of Rajasthan.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                        <h4>Fast Service</h4>
+                        <p>Prompt and courteous 24x7 service.</p>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon"><i class="fas fa-sink"></i></div>
+                        <h4>Hygienic Kitchen</h4>
+                        <p>Exacting standards of cleanliness and food safety.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding bg-dark has-mandala-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title gold-gradient-text">Visual Journey <span class="title-underline"></span></h2>
+                <p>A glimpse into our royal heritage and modern comfort.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item reveal zoom-in" onclick="openLightbox(this)">
+                    <img src="sevtamatar.png" alt="Exterior Night Image">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal zoom-in delay-1" onclick="openLightbox(this)">
+                    <img src="counter.img.jpeg" alt="Reception">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal zoom-in delay-2" onclick="openLightbox(this)">
+                    <img src="fries.jpeg" alt="Dining Hall">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal zoom-in" onclick="openLightbox(this)">
+                    <img src="main2.img.jpeg" alt="Rooms">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal zoom-in delay-1" onclick="openLightbox(this)">
+                    <img src="snacks.jpeg" alt="Culinary Art">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+                <div class="gallery-item reveal zoom-in delay-2" onclick="openLightbox(this)">
+                    <!-- Using a golden pattern/logo placeholder -->
+                    <img src="dukanimg.jpeg" alt="Hotel Elements">
+                    <div class="gallery-overlay"><i class="fas fa-search-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities-section section-padding has-textured-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title">Premium Facilities <span class="title-underline"></span></h2>
+                <p>Everything you need for a comfortable stay and memorable visit.</p>
+            </div>
+            <div class="grid-layout three-cols">
+                <div class="facility-card reveal fade-up">
+                    <div class="icon-circle"><i class="fas fa-door-open"></i></div>
+                    <h4>24x7 Open</h4>
+                </div>
+                <div class="facility-card reveal fade-up delay-1">
+                    <div class="icon-circle"><i class="fas fa-snowflake"></i></div>
+                    <h4>AC & Non-AC Rooms</h4>
+                </div>
+                <div class="facility-card reveal fade-up delay-2">
+                    <div class="icon-circle"><i class="fas fa-car"></i></div>
+                    <h4>Parking Available</h4>
+                </div>
+                <div class="facility-card reveal fade-up">
+                    <div class="icon-circle"><i class="fas fa-child"></i></div>
+                    <h4>Family Friendly</h4>
+                </div>
+                <div class="facility-card reveal fade-up delay-1">
+                    <div class="icon-circle"><i class="fas fa-road"></i></div>
+                    <h4>Highway Location</h4>
+                </div>
+                <div class="facility-card reveal fade-up delay-2">
+                    <div class="icon-circle"><i class="fas fa-pump-soap"></i></div>
+                    <h4>Clean & Hygienic</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider"></div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding bg-dark has-mandala-bg">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2 class="section-title gold-gradient-text">Get in Touch <span class="title-underline"></span></h2>
+                <p>Reach out to us for reservations or inquiries.</p>
+            </div>
+            <div class="split-layout">
+                <div class="contact-info reveal fade-right">
+                    <div class="info-block">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>9FWV+HH6 Ramsnehi Rajasthani family Restaurant, Hatai, Madhya Pradesh 456335</p>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 79879 28779</p>
+                            <p>+91 62671 30613</p>
+                        </div>
+                    </div>
+                    <div class="info-block">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hotelramsnehi@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="map-container">
+                        <!-- Google Maps iframe placeholder -->
+                        <iframe
+                            src="https://www.google.com/maps?q=23.39663624596341,75.49432094633795&hl=en&z=15&output=embed"
+                            width="100%" height="250" style="border:0; border-radius: 8px;" allowfullscreen=""
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+                <div class="contact-form-container reveal fade-left">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Ex: Rahul Sharma">
+                            <span class="error-text">Please enter a valid name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Ex: 9876543210">
+                            <span class="error-text">Please enter a valid 10-digit phone number.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Write your inquiry here..."></textarea>
+                            <span class="error-text">Message cannot be empty.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-glow btn-full">Send Message</button>
+                        <div id="formSuccessMessage" class="success-text"
+                            style="display:none; margin-top:15px; color:#4caf50;">Thank you! Your message has been sent
+                            successfully.</div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top-border"></div>
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h2 class="footer-logo gold-gradient-text">Ramsnehi</h2>
+                <h3 class="footer-sublogo">Rajasthani</h3>
+                <p>Pure Veg Family Restaurant & Hotel providing royal hospitality round the clock, ensuring comfort,
+                    hygiene and a memorable stay.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#rooms">Our Rooms</a></li>
+                    <li><a href="#restaurant">Restaurant Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Connected With Us</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/hotel_ramsnehi_rajasthani_?igsh=ZHVlZXd3YTNtYmdu"
+                        aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="TripAdvisor"><i class="fab fa-tripadvisor"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Hotel Ramsnehi Rajasthani – Family Restaurant. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917987928779" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Booking Modal Popup -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 class="gold-gradient-text">Book Your Stay</h2>
+            <p>Fill out the form below to reserve your room.</p>
+            <form id="bookingForm" class="contact-form">
+                <div class="form-group">
+                    <label for="roomType">Room Type</label>
+                    <select id="roomType" name="roomType" required>
+                        <option value="AC Room">AC Room (₹1,499/night)</option>
+                        <option value="Non-AC Room">Non-AC Room (₹999/night)</option>
+                        <option value="Family Room">Family Room (₹2,999/night)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="checkin">Check-in Date</label>
+                    <input type="date" id="checkin" name="checkin" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookerName">Full Name</label>
+                    <input type="text" id="bookerName" name="bookerName" required>
+                </div>
+                <div class="form-group">
+                    <label for="bookerPhone">Phone Number</label>
+                    <input type="tel" id="bookerPhone" name="bookerPhone" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-glow btn-full">Submit Booking Request</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Lightbox Popup -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
